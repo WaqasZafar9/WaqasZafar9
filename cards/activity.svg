@@ -13,7 +13,7 @@
 </style>
 <defs></defs>
 <rect x=".5" y=".5" width="839" height="315" rx="10" fill="#0f1411" stroke="#222b25"/>
-<g class="fade" style="animation-delay:0.95s"><text x="40.0" y="46.0" class="s6" font-size="15" fill="#eef2ef">Activity</text><text x="800.0" y="46.0" class="s4" font-size="13" fill="#6d7770" text-anchor="end">Last 12 months, updated 20 Dec</text></g>
+<g class="fade" style="animation-delay:0.95s"><text x="40.0" y="46.0" class="s6" font-size="15" fill="#eef2ef">Activity</text><text x="800.0" y="46.0" class="s4" font-size="13" fill="#6d7770" text-anchor="end">Last 12 months, updated 21 Dec</text></g>
 <g class="rise" style="animation-delay:1.01s"><text x="40.0" y="104.0" class="s7" font-size="26" fill="#eef2ef" letter-spacing="-0.4">1,757</text><text x="40.0" y="128.0" class="s4" font-size="13" fill="#9aa49d">contributions</text></g>
 <g class="rise" style="animation-delay:1.06s"><text x="230.0" y="104.0" class="s7" font-size="26" fill="#eef2ef" letter-spacing="-0.4">0 days</text><text x="230.0" y="128.0" class="s4" font-size="13" fill="#9aa49d">current streak, best 27</text></g>
 <g class="rise" style="animation-delay:1.11s"><text x="420.0" y="104.0" class="s7" font-size="26" fill="#eef2ef" letter-spacing="-0.4">197</text><text x="420.0" y="128.0" class="s4" font-size="13" fill="#9aa49d">active days</text></g>
